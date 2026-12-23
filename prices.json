@@ -1,13 +1,13 @@
 {
-  "price_gram_24k": 6434,
-  "price_gram_21k": 5630,
-  "price_gram_18k": 4826,
-  "gold_pound": 45040,
-  "ounce_usd": 3598,
-  "buy_price": 5630,
-  "sell_price": 5580,
+  "price_gram_24k": 6428,
+  "price_gram_21k": 5625,
+  "price_gram_18k": 4821,
+  "gold_pound": 45000,
+  "ounce_usd": 3607,
+  "buy_price": 5625,
+  "sell_price": 5575,
   "usd_to_egp": 53.87,
-  "sagha_usd": 55.61,
-  "updated_at": "2026-12-23 16:22:26",
+  "sagha_usd": 55.43,
+  "updated_at": "2026-12-23 22:03:49",
   "source": "https://t.me/s/goldpricenowlive?before=9999999"
 }
